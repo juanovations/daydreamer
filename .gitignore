@@ -1,1 +1,3 @@
 build/
+loops/
+__pycache__/
